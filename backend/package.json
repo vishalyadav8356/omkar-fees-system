@@ -1,0 +1,16 @@
+{
+  "name": "omkar-tutorials-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npx nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Backend API for Omkar Tutorials Fees Management System",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "private": true
+}

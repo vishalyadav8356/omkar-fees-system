@@ -1,0 +1,22 @@
+# Ignore installed dependencies
+node_modules/
+
+# Ignore environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Ignore generated build files
+dist/
+build/
+
+# Ignore application logs
+logs/
+*.log
+
+# Ignore test coverage reports
+coverage/
+
+# Ignore operating system files
+.DS_Store
+Thumbs.db
