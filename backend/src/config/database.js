@@ -4,12 +4,12 @@ import mongoose from "mongoose";
 export async function connectDatabase() {
 
     // Check whether database configuration is available
-    if (!process.env.MONGO_URI || !process.env.DB_NAME) {
+    if (!process.env.MONGODB_URI || !process.env.DB_NAME) {
         throw new Error("MongoDB configuration is missing");
     }
 
     // Connect to MongoDB using the configured database
-    await mongoose.connect(process.env.MONGO_URI, {
+    await mongoose.connect(process.env.MONGODB_URI, {
         dbName: process.env.DB_NAME,
         maxPoolSize: 10,
         minPoolSize: 0,
