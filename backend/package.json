@@ -7,15 +7,16 @@
         "dev": "nodemon server.js",
         "init-counters": "node scripts/initializeCounters.js",
         "create-branch": "node scripts/createBranch.js",
-          "test": "node --test tests/user.model.test.js tests/branch.model.test.js tests/counter.model.test.js tests/branch.validator.test.js",
-    "test:integration": "node --test --test-concurrency=1 tests/id.service.integration.test.js tests/branch.repository.integration.test.js tests/branch.service.integration.test.js",
-    "test:all": "npm test && npm run test:integration"
+       "test": "node --test tests/user.model.test.js tests/branch.model.test.js tests/counter.model.test.js tests/branch.validator.test.js tests/password.service.test.js tests/password.validator.test.js",
+        "test:integration": "node --test --test-concurrency=1 tests/id.service.integration.test.js tests/branch.repository.integration.test.js tests/branch.service.integration.test.js",
+        "test:all": "npm test && npm run test:integration"
     },
     "keywords": [],
     "author": "",
     "license": "ISC",
     "description": "Backend API for Omkar Tutorials Fees Management System",
     "dependencies": {
+        "bcrypt": "^6.0.0",
         "cors": "^2.8.6",
         "dotenv": "^18.0.10",
         "express": "^5.3.0",
